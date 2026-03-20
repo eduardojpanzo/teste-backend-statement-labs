@@ -40,8 +40,6 @@ public class ParkingController {
     private final CheckInUseCase  checkInUseCase;
     private final CheckOutUseCase checkOutUseCase;
 
-    // Para as consultas simples usamos os repositórios via interfaces do Domain
-    // Numa aplicação maior, criaríamos Use Cases específicos para cada consulta
     private final SpotRepository   spotRepository;
     private final TicketRepository ticketRepository;
 
