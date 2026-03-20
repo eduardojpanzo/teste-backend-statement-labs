@@ -64,9 +64,9 @@ public class Ticket {
 
 
     private double calculateHours() {
-        long minutes = ChronoUnit.MINUTES.between(checkInTime, checkOutTime);
-        if (minutes < 1) minutes = 1; // mínimo de cobrança: 1 minuto
-        return minutes / 60.0;
+        long second = ChronoUnit.SECONDS.between(checkInTime, checkOutTime);
+        double hours = (double) second / 3600.0;
+        return Math.ceil(hours);
     }
 
     public boolean isActive() {
